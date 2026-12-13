@@ -1,0 +1,8 @@
+{
+  "name": "lanca-ai",
+  "version": "1.0.0",
+  "description": "Lança AI — Plugin Electron de Workflow Integration para DaVinci Resolve Studio no Windows (100% HTML5, CSS3 e Vanilla JS, sem build ou dependencias externas).",
+  "main": "main.js",
+  "author": "Lança Vídeos AI",
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ResolveFlow Studio",
+  "description": "Plugin Electron Workflow Integration 100% Vanilla HTML5, CSS3 e JS para DaVinci Resolve Studio no Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

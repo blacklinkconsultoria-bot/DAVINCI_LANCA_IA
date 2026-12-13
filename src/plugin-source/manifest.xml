@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BlackmagicDesign>
+  <Plugin>
+    <Id>com.lancavideos.ai</Id>
+    <Name>Lança AI</Name>
+    <Version>1.0.0</Version>
+    <Description>Estudio de Capas 9:16 com zona segura 4:5, captura de frame da agulha, exportacao PNG 1080x1920 offscreen, insercao automatica no 1o frame da timeline e criacao de layouts com IA via OpenRouter para DaVinci Resolve Studio.</Description>
+    <FilePath>main.js</FilePath>
+    <Type>WorkflowIntegration</Type>
+  </Plugin>
+</BlackmagicDesign>
